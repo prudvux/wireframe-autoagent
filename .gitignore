@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Claude Code local state (if any)
+.claude/
+
+# Node / package manager artifacts (if the repo ever grows tooling)
+node_modules/
+dist/
+build/
+*.log
